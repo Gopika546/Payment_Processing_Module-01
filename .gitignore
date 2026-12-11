@@ -1,0 +1,19 @@
+﻿
+# Visual Studio temporary files
+.vs/
+*.user
+*.suo
+
+# Build output
+bin/
+obj/
+
+# Temporary files
+*.tmp
+*.log
+
+# NuGet
+packages/
+
+# User-specific files
+*.cache
